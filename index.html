@@ -1,1 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impulso Digital</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#d4af37;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:800px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:90px 10%;
+}
+
+.titulo{
+    text-align:center;
+    color:#d4af37;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.categorias{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#161616;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+    border:1px solid #222;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#d4af37;
+}
+
+.card h3{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.beneficios{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.beneficio{
+    background:#161616;
+    padding:25px;
+    border-left:5px solid #d4af37;
+    border-radius:10px;
+}
+
+.sobre{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.cta{
+    background:#d4af37;
+    color:black;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.cta h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.cta a{
+    display:inline-block;
+    background:black;
+    color:#d4af37;
+    text-decoration:none;
+    padding:15px 40px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#050505;
+    color:#999;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+
+<h1>Impulso Digital</h1>
+
+<p>
+Convierte el conocimiento en resultados.
+Descubre cursos y libros digitales sobre repostería,
+carpintería, emprendimiento, desarrollo personal,
+negocios y mucho más.
+</p>
+
+<a href="#" class="btn">Explorar Cursos</a>
+
+</div>
+</header>
+
+<section>
+
+<h2 class="titulo">Categorías</h2>
+
+<div class="categorias">
+
+<div class="card">
+<h3>📚 Libros Digitales</h3>
+<p>Aprende desde cualquier lugar con material práctico y actualizado.</p>
+</div>
+
+<div class="card">
+<h3>🎂 Repostería</h3>
+<p>Recetas, decoración y técnicas para emprender.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Carpintería</h3>
+<p>Proyectos paso a paso para todos los niveles.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Emprendimiento</h3>
+<p>Estrategias para crear y hacer crecer tu negocio.</p>
+</div>
+
+<div class="card">
+<h3>💰 Finanzas</h3>
+<p>Educación financiera y generación de ingresos.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Desarrollo Personal</h3>
+<p>Productividad, disciplina y crecimiento profesional.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">¿Por qué elegirnos?</h2>
+
+<div class="beneficios">
+
+<div class="beneficio">
+✅ Acceso inmediato a todos los productos.
+</div>
+
+<div class="beneficio">
+✅ Aprende a tu ritmo y desde cualquier dispositivo.
+</div>
+
+<div class="beneficio">
+✅ Contenido seleccionado para generar resultados reales.
+</div>
+
+<div class="beneficio">
+✅ Actualizaciones constantes.
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="sobre">
+
+<h2 class="titulo">Nuestra Misión</h2>
+
+<p style="font-size:20px; line-height:1.8;">
+En Impulso Digital creemos que el conocimiento es la herramienta
+más poderosa para transformar vidas. Nuestra misión es acercar
+educación práctica, accesible y de calidad a miles de personas
+que desean crecer personal y profesionalmente.
+</p>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Empieza Hoy Tu Transformación</h2>
+
+<p style="margin-bottom:30px;">
+Accede a cursos y libros digitales que pueden ayudarte
+a alcanzar nuevas metas.
+</p>
+
+<a href="#">Ver Catálogo</a>
+
+</section>
+
+<footer>
+
+© 2026 Impulso Digital | Cursos y Libros Online
+
+</footer>
+
+</body>
+</html>
